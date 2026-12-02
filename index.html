@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warung Kopi Asix — Ngopi Santai & Mabar PlayStation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            espresso: '#120E0C',
+            roast: '#1E1714',
+            caramel: '#D97706',
+            psblue: '#0070D1',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #120E0C; }
+    ::-webkit-scrollbar-thumb { background: #3A2C25; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #D97706; }
+
+    .ps-glow {
+      box-shadow: 0 0 24px rgba(0, 112, 209, 0.25);
+    }
+    .coffee-glow {
+      box-shadow: 0 0 24px rgba(217, 119, 6, 0.2);
+    }
+  </style>
+</head>
+<body class="bg-espresso text-stone-100 antialiased selection:bg-amber-500 selection:text-stone-950">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-espresso/90 border-b border-stone-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500 via-orange-600 to-blue-600 p-[2px] group-hover:scale-105 transition">
+          <div class="w-full h-full bg-espresso rounded-[10px] flex items-center justify-center font-extrabold text-lg tracking-tight">
+            <span class="text-amber-400">W</span><span class="text-sky-400">A</span>
+          </div>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="
